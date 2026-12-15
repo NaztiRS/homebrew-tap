@@ -1,6 +1,6 @@
 cask "downbender" do
-  version "1.9.1"
-  sha256 "b210a1ac3b3556d9a59a88315e27d33d0725b6a61fb0db43bed17449a1805b10"
+  version "1.9.4"
+  sha256 "aba4f0064a1a2daedaef161cbcdd59d778186e3c1abf5f84093382c5beff11d0"
 
   url "https://github.com/NaztiRS/downbender/releases/download/v#{version}/Downbender.dmg"
   name "Downbender"

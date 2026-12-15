@@ -2,8 +2,7 @@ cask "downbender" do
   version "1.9.1"
   sha256 "b210a1ac3b3556d9a59a88315e27d33d0725b6a61fb0db43bed17449a1805b10"
 
-  url "https://github.com/NaztiRS/downbender/releases/download/v#{version}/Downbender.dmg",
-      verified: "github.com/NaztiRS/downbender/"
+  url "https://github.com/NaztiRS/downbender/releases/download/v#{version}/Downbender.dmg"
   name "Downbender"
   desc "Video downloader and MP3 extractor powered by yt-dlp"
   homepage "https://naztirs.github.io/downbender/"
